@@ -1,3 +1,3 @@
 # Family tree
 
-A private page for family. The contents are encrypted and open only with the family password.
+The Youmara family tree. Open the page to explore it.
